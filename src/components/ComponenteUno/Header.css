@@ -1,0 +1,24 @@
+:root {
+--cream:      #f5f0e4;
+--tan-light:  #e8d9b0;
+--tan-dark:   #c9a44a;
+--gold-hover: #b8922a;
+--text-label: #8a7a5a;
+--text-title: #5a4a2a;
+--white:      #ffffff;
+}
+
+.componente-uno {
+background-color: var(--tan-light);
+border-bottom: 1.5px solid #d4c090;
+padding: 18px 24px;
+text-align: center;
+}
+
+.componente-uno p {
+font-size: 0.75rem;
+font-weight: 700;
+letter-spacing: 0.22em;
+text-transform: uppercase;
+color: var(blue);
+}

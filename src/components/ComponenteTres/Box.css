@@ -1,0 +1,75 @@
+:root {
+--cream:      #f5f0e4;
+--tan-light:  #e8d9b0;
+--tan-dark:   #c9a44a;
+--gold-hover: #b8922a;
+--text-label: #8a7a5a;
+--text-title: #5a4a2a;
+--white:      #ffffff;
+}
+
+.cards-section {
+padding: 28px 20px;
+display: flex;
+gap: 16px;
+}
+
+.card {
+flex: 1;
+background-color: #ffffff;
+border-radius: 12px;
+overflow: hidden;
+display: flex;
+flex-direction: column;
+min-height: 230px; 
+box-shadow: 0 1px 6px rgba(0,0,0,0.07);
+}
+
+.card:hover {
+transform: translateY(-3px);
+box-shadow: 0 6px 20px rgba(0,0,0,0.11);
+}
+
+.card-top {
+background-color: #e8d9b0;
+flex: 1.4;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+.card-top p {
+font-size: 0.65rem;
+font-weight: 700;
+letter-spacing: 0.18em;
+text-transform: uppercase;
+color: var(--text-label);
+text-align: center;
+line-height: 1.7;
+}
+
+.card-bottom {
+flex: 1;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+.card-bottom p {
+font-size: 0.7rem;
+font-weight: 700;
+letter-spacing: 0.18em;
+text-transform: uppercase;
+color: var(--text-title);
+}
+
+
+
+@media (max-width: 680px) {
+.cards-section { flex-wrap: wrap; }
+.card { flex: 1 1 calc(50% - 8px); min-height: 200px; }
+}
+
+@media (max-width: 400px) {
+.card { flex: 1 1 100%; }
+}

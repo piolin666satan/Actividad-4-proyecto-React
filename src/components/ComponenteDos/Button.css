@@ -1,0 +1,34 @@
+:root {
+--cream:      #f5f0e4;
+--tan-light:  #e8d9b0;
+--tan-dark:   #c9a44a;
+--gold-hover: #b8922a;
+--text-label: #8a7a5a;
+--text-title: #5a4a2a;
+--white:      #ffffff;
+}
+
+.componente-dos-wrapper {
+    padding: 0 20px 28px 20px;
+}
+
+.componente-dos {
+    background-color: var(--tan-dark);
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.componente-dos:hover {
+    background-color: var(--gold-hover);
+}
+
+.componente-dos p {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--white);
+}
