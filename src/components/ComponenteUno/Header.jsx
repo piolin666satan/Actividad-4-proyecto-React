@@ -2,7 +2,7 @@ import './Header.css'
 
 function Header() {
     return (
-  <header class="componente-uno">
+  <header className="componente-uno">
     <p>Componente Uno</p>
   </header>
     )

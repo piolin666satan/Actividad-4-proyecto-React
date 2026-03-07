@@ -2,8 +2,8 @@ import './Button.css'
 
 function Button() {
     return (
-  <div class="componente-dos-wrapper">
-    <div class="componente-dos">
+  <div className="componente-dos-wrapper">
+    <div className="componente-dos">
       <p>Componente Dos</p>
     </div>
   </div>
